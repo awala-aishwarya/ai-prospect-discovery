@@ -1,0 +1,17 @@
+﻿{
+    "success":  true,
+    "query":  "Startup founders in London UK",
+    "total_prospects":  1,
+    "prospects":  [
+                      {
+                          "name":  "Prospect 1",
+                          "location":  "London, United Kingdom",
+                          "social_link":  [
+                                              {
+                                                  "platform":  "LinkedIn",
+                                                  "link":  "[REDACTED]"
+                                              }
+                                          ]
+                      }
+                  ]
+}

@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+httpx
+beautifulsoup4
+python-dotenv
+google-genai
+email-validator
+phonenumbers
+rapidfuzz
+cachetools
+pytest

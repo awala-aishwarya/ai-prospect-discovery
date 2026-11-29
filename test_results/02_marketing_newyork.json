@@ -1,0 +1,27 @@
+﻿{
+    "success":  true,
+    "query":  "Digital marketing agency owners in New York USA",
+    "total_prospects":  2,
+    "prospects":  [
+                      {
+                          "name":  "Prospect 1",
+                          "location":  "New York City Metropolitan Area",
+                          "social_link":  [
+                                              {
+                                                  "platform":  "LinkedIn",
+                                                  "link":  "[REDACTED]"
+                                              }
+                                          ]
+                      },
+                      {
+                          "name":  "Prospect 2",
+                          "location":  "New York City Metropolitan Area",
+                          "social_link":  [
+                                              {
+                                                  "platform":  "LinkedIn",
+                                                  "link":  "[REDACTED]"
+                                              }
+                                          ]
+                      }
+                  ]
+}

@@ -1,0 +1,27 @@
+﻿{
+    "success":  true,
+    "query":  "Restaurant owners in Dubai UAE",
+    "total_prospects":  2,
+    "prospects":  [
+                      {
+                          "name":  "Prospect 1",
+                          "location":  "Dubai, United Arab Emirates",
+                          "social_link":  [
+                                              {
+                                                  "platform":  "LinkedIn",
+                                                  "link":  "[REDACTED]"
+                                              }
+                                          ]
+                      },
+                      {
+                          "name":  "Prospect 2",
+                          "location":  "Dubai, United Arab Emirates",
+                          "social_link":  [
+                                              {
+                                                  "platform":  "X",
+                                                  "link":  "[REDACTED]"
+                                              }
+                                          ]
+                      }
+                  ]
+}

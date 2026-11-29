@@ -1,0 +1,97 @@
+﻿{
+    "success":  true,
+    "query":  "Football lovers in Washington DC in USA",
+    "total_prospects":  7,
+    "prospects":  [
+                      {
+                          "name":  "Prospect 1",
+                          "location":  "Washington D.C.",
+                          "social_link":  [
+                                              {
+                                                  "platform":  "Google",
+                                                  "link":  "[REDACTED]"
+                                              },
+                                              {
+                                                  "platform":  "Facebook",
+                                                  "link":  "[REDACTED]"
+                                              },
+                                              {
+                                                  "platform":  "Instagram",
+                                                  "link":  "[REDACTED]"
+                                              },
+                                              {
+                                                  "platform":  "Phone",
+                                                  "link":  "[REDACTED]"
+                                              },
+                                              {
+                                                  "platform":  "Phone",
+                                                  "link":  "[REDACTED]"
+                                              },
+                                              {
+                                                  "platform":  "Phone",
+                                                  "link":  "[REDACTED]"
+                                              }
+                                          ]
+                      },
+                      {
+                          "name":  "Prospect 2",
+                          "location":  "Washington D.C.",
+                          "social_link":  [
+                                              {
+                                                  "platform":  "Google",
+                                                  "link":  "[REDACTED]"
+                                              }
+                                          ]
+                      },
+                      {
+                          "name":  "Prospect 3",
+                          "location":  "Washington D.C.",
+                          "social_link":  [
+                                              {
+                                                  "platform":  "X",
+                                                  "link":  "[REDACTED]"
+                                              }
+                                          ]
+                      },
+                      {
+                          "name":  "Prospect 4",
+                          "location":  "Washington, D.C.",
+                          "social_link":  [
+                                              {
+                                                  "platform":  "X",
+                                                  "link":  "[REDACTED]"
+                                              }
+                                          ]
+                      },
+                      {
+                          "name":  "Prospect 5",
+                          "location":  "Washington, DC area",
+                          "social_link":  [
+                                              {
+                                                  "platform":  "X",
+                                                  "link":  "[REDACTED]"
+                                              }
+                                          ]
+                      },
+                      {
+                          "name":  "Prospect 6",
+                          "location":  "Washington D.C.",
+                          "social_link":  [
+                                              {
+                                                  "platform":  "Facebook",
+                                                  "link":  "[REDACTED]"
+                                              }
+                                          ]
+                      },
+                      {
+                          "name":  "Prospect 7",
+                          "location":  "Washington, D.C. area",
+                          "social_link":  [
+                                              {
+                                                  "platform":  "X",
+                                                  "link":  "[REDACTED]"
+                                              }
+                                          ]
+                      }
+                  ]
+}
