@@ -1,8 +1,7 @@
 AI-Powered Multi-Platform Prospect Discovery API
 Python Practical Assessment — Dxora Technologies
-
-
 A FastAPI backend that converts natural-language audience queries into structured prospect records using Gemini and publicly indexed web search results.
+Live demo: Swagger UI · Source: GitHub
 Project Overview
 The application extracts the target audience, interest and geographic constraints from a query, searches across multiple platforms, evaluates candidate relevance, consolidates duplicates and validates available public business contact information.
 It is a working assessment prototype, not a verified lead database. Results are supported by search-result evidence, but identities, professional roles and contact ownership are not independently authenticated.
@@ -25,14 +24,12 @@ HTTP requests	HTTPX, asyncio
 Contact validation	email-validator, phonenumbers
 Caching	cachetools
 Configuration	python-dotenv
-
 Quick Start
 1. Clone the repository
 ```bash
 git clone https://github.com/awala-aishwarya/ai-prospect-discovery.git
 cd ai-prospect-discovery
 ```
-
 2. Install dependencies
 Requires Python 3.12, internet access, a Gemini API key and a Serper API key.
 Windows PowerShell
@@ -50,7 +47,6 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 cp .env.example .env
 ```
-
 3. Configure environment variables
 Open `.env` and replace the credential placeholders with your own keys.
 ```dotenv
@@ -64,7 +60,6 @@ SEARCH_RESULTS_PER_PLATFORM=10
 CACHE_TTL=600
 ```
 The timeout applies to individual external requests, not the complete pipeline. The cache TTL is measured in seconds. Never commit the `.env` file or expose actual API keys.
-
 4. Start the server
 ```bash
 python -m uvicorn app.main:app --host 0.0.0.0 --port 4000
@@ -200,7 +195,7 @@ Total	32	13	5/5 successful
 The final runs produced 13 records and 18 platform/contact links, including three phone links. No real email or WhatsApp links were returned. The football test demonstrated cross-platform consolidation and phone extraction; the other tests demonstrated selective profile discovery with limited coverage.
 The reduction from 32 to 13 records (59.4%) reflects more selective filtering across live searches, not a measured improvement in accuracy. Separate synthetic development checks exercised URL, email, phone and WhatsApp validation and duplicate consolidation. No completed automated test suite or formal accuracy benchmark is claimed.
 Saved test responses
-The test_results/ directory contains five redacted JSON responses. Names and links were removed before publication; queries, locations, counts and platform labels are preserved. Original responses are retained privately.
+The test_results/ directory contains five redacted JSON responses. Names and links were redacted before publication; queries, locations, counts and platform labels are preserved. Original responses are retained privately.
 Additional verification — November 29, 2026
 A repeated Washington DC football query returned HTTP 200. All nine adapters completed successfully, producing 72 raw results, 24 filtered candidates and one final prospect. Threads returned no search results. Two Gemini requests and nine Serper requests succeeded.
 The logged processing interval was approximately 21.5 seconds. This is one observed execution, not a latency benchmark. The changed result count demonstrates the variability of live discovery and strict relevance filtering.
@@ -217,6 +212,22 @@ Contact enrichment is limited to associated website domains and available search
 Source evidence, relevance scores and platform failure metadata are retained internally rather than exposed in the public response.
 Future improvements include labeled relevance evaluation, stronger source attribution, authorized native platform integrations, improved identity resolution and production access controls. A frontend, persistent database and multi-provider integration were intentionally excluded from the current assessment scope.
 Deployment
-Local execution has been verified at `http://localhost:4000`. The public API and Swagger documentation links will be added after deployment is successfully verified.
+The application is deployed on Render and can be tested without local installation.
+Live API documentation: Swagger UI
+POST endpoint: `https://ai-prospect-discovery-6bhc.onrender.com/prospect-discovery`
+OpenAPI schema: View schema
+Cloud verification — November 29, 2026
+The deployed Swagger UI loaded successfully. A POST request using `Startup founders in London UK` returned HTTP 200, `success: true`, and one prospect with a LinkedIn link. This confirms functional cloud execution, not independently verified founder status.
+Hosting configuration
+The service uses Render's free Python web service, GitHub main branch, FastAPI and Uvicorn. Python 3.12.1 was selected in the deployment configuration.
+Build command
+```bash
+pip install -r requirements.txt
+```
+Start command
+```bash
+python -m uvicorn app.main:app --host 0.0.0.0 --port $PORT
+```
+Credentials are configured through Render environment variables, not committed to GitHub. The free instance may experience cold-start delays. The root URL has no homepage route; use `/docs` for the interactive demonstration. The public endpoint is unauthenticated and can consume external API credits, so provider usage limits and monitoring are important during evaluation.
 Conclusion
-The project demonstrates an end-to-end workflow from natural-language interpretation to multi-platform search, relevance assessment, consolidation, contact enrichment and structured API responses. All five required queries executed successfully, with documented limitations in discovery coverage and independent verification.
+The project demonstrates an end-to-end workflow from natural-language interpretation to multi-platform search, relevance assessment, consolidation, contact enrichment and structured API responses. All five required local queries and one additional cloud test executed successfully, with documented limitations in discovery coverage and independent verification.
