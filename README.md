@@ -1,5 +1,7 @@
 AI-Powered Multi-Platform Prospect Discovery API
 Python Practical Assessment — Dxora Technologies
+
+
 A FastAPI backend that converts natural-language audience queries into structured prospect records using Gemini and publicly indexed web search results.
 Project Overview
 The application extracts the target audience, interest and geographic constraints from a query, searches across multiple platforms, evaluates candidate relevance, consolidates duplicates and validates available public business contact information.
